@@ -1,0 +1,3 @@
+Pillow>=10.0.0
+rites>=0.4.2
+colored>=2.3.0
